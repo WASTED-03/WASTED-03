@@ -1,5 +1,5 @@
 <!-- 🌌 Galaxy Banner -->
-<img src="https://media.giphy.com/media/3oEjI6SIIHBdRxXI40/giphy.gif" width="100%" />
+<img src="[https://media.giphy.com/media/3oEjI6SIIHBdRxXI40/giphy.gif](https://www.google.com/url?sa=i&url=https%3A%2F%2Fgithub.com%2Ftopics%2Fgif-animation%3Fo%3Ddesc%26s%3Dstars&psig=AOvVaw3DlRKqJ7TvqeD-aO7MUEer&ust=1762287290890000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCOCYsvLl1pADFQAAAAAdAAAAABAE)" width="100%" />
 
 <div align="center">
   <h1>Hi there, I'm <span style="color:#61dafb;">Arnav Ashok</span> 👋</h1>
